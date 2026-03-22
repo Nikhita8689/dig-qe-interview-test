@@ -1,0 +1,20 @@
+{
+  "name": "nutrien_wiki",
+  "type": "module",
+  "scripts": {
+    "wdio": "wdio run ./wdio.conf.js",
+    "wdio-headless": "wdio run ./wdio.conf.js --headless"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.2",
+    "@babel/register": "^7.24.6",
+    "@wdio/allure-reporter": "^9.26.1",
+    "@wdio/cli": "^8.39.1",
+    "@wdio/cucumber-framework": "^8.39.0",
+    "@wdio/local-runner": "^8.39.1",
+    "@wdio/spec-reporter": "^8.39.0",
+    "wdio-html-nice-reporter": "^8.1.7",
+    "wdio-wait-for": "^3.0.11"
+  }
+}
